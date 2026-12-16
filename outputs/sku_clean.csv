@@ -1,0 +1,21 @@
+sku,category,supplier_country,lead_time_days_standard,moq,opening_stock_2024_01_01
+SKU-001,Forklift Parts,Japan,45,10,297
+SKU-002,Forklift Parts,Thailand,21,20,186
+SKU-003,Forklift Parts,Thailand,21,50,285
+SKU-004,Forklift Parts,Japan,45,50,305
+SKU-005,Forklift Parts,UK,60,20,260
+SKU-006,Hydraulic,Thailand,21,50,184
+SKU-007,Hydraulic,Thailand,21,50,264
+SKU-008,Hydraulic,Thailand,21,50,287
+SKU-009,Hydraulic,UK,60,50,227
+SKU-010,Hydraulic,Thailand,21,50,238
+SKU-011,Electrical,UK,60,20,298
+SKU-012,Electrical,UK,60,50,182
+SKU-013,Electrical,UK,60,20,153
+SKU-014,Electrical,Japan,45,10,257
+SKU-015,Electrical,Japan,45,10,169
+SKU-016,Consumables,Japan,45,50,204
+SKU-017,Consumables,Thailand,21,10,260
+SKU-018,Consumables,Thailand,21,20,376
+SKU-019,Consumables,Thailand,21,50,372
+SKU-020,Consumables,Japan,45,10,399

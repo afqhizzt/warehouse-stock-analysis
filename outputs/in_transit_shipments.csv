@@ -1,0 +1,8 @@
+po_no,sku,supplier_country,order_date,qty,eta,actual_arrival,status,delivery_status,delay_days,actual_lead_time,expected_lead_time,days_overdue,shipment_status
+PO-0017,SKU-001,Japan,2025-11-10,150,2025-12-25,,In transit,In transit,,,45,8,Overdue
+PO-0085,SKU-005,UK,2025-11-10,80,2026-01-09,,In transit,In transit,,,60,-7,Not yet due
+PO-0152,SKU-009,UK,2025-09-29,150,2025-11-28,,In transit,In transit,,,60,35,Overdue
+PO-0153,SKU-009,UK,2025-11-10,150,2026-01-09,,In transit,In transit,,,60,-7,Not yet due
+PO-0187,SKU-011,UK,2025-11-10,220,2026-01-09,,In transit,In transit,,,60,-7,Not yet due
+PO-0204,SKU-012,UK,2025-11-10,250,2026-01-09,,In transit,In transit,,,60,-7,Not yet due
+PO-0221,SKU-013,UK,2025-11-10,100,2026-01-09,,In transit,In transit,,,60,-7,Not yet due

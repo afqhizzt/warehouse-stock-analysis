@@ -1,0 +1,21 @@
+sku,recent_avg_demand,previous_avg_demand,demand_variance_pct,demand_alert,recommended_action
+SKU-001,47.333333333333336,117.0,-59.54,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-002,59.666666666666664,66.0,-9.6,Normal,Continue monitoring demand
+SKU-003,81.66666666666667,98.33333333333333,-16.95,Normal,Continue monitoring demand
+SKU-004,302.0,269.0,12.27,Normal,Continue monitoring demand
+SKU-005,26.666666666666668,56.333333333333336,-52.66,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-006,80.33333333333333,105.33333333333333,-23.73,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-007,17.5,13.666666666666666,28.05,REVIEW DEMAND,Investigate demand increase and review replenishment
+SKU-008,20.5,7.0,192.86,REVIEW DEMAND,Investigate demand increase and review replenishment
+SKU-009,94.66666666666667,86.33333333333333,9.65,Normal,Continue monitoring demand
+SKU-010,65.33333333333333,160.0,-59.17,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-011,151.66666666666666,148.66666666666666,2.02,Normal,Continue monitoring demand
+SKU-012,329.3333333333333,291.6666666666667,12.91,Normal,Continue monitoring demand
+SKU-013,77.0,154.33333333333334,-50.11,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-014,147.0,143.66666666666666,2.32,Normal,Continue monitoring demand
+SKU-015,9.0,15.333333333333334,-41.3,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-016,154.66666666666666,180.33333333333334,-14.23,Normal,Continue monitoring demand
+SKU-017,132.33333333333334,131.33333333333334,0.76,Normal,Continue monitoring demand
+SKU-018,62.666666666666664,132.0,-52.53,REVIEW DEMAND,Investigate demand decrease and review excess stock
+SKU-019,61.666666666666664,70.33333333333333,-12.32,Normal,Continue monitoring demand
+SKU-020,149.0,152.33333333333334,-2.19,Normal,Continue monitoring demand
